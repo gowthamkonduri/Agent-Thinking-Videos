@@ -1,0 +1,8 @@
+{
+  "brief": "Short social media clip for Twitter/X — eye-catching and shareable",
+  "headline": "We just open-sourced our entire design system",
+  "body": "400+ components. Fully accessible. MIT licensed. Built with React and Tailwind. We spent 2 years building this internally — now it's yours.",
+  "call_to_action": "github.com/example/design-system",
+  "style_notes": "Bold, high-contrast, punchy. This needs to stop someone mid-scroll. Think big typography, fast transitions, maybe a subtle code/terminal aesthetic. The vibe is 'confident open-source project, not corporate announcement'.",
+  "duration_seconds": 5
+}

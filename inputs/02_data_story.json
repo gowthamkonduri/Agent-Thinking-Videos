@@ -1,0 +1,12 @@
+{
+  "brief": "Animated data story for a quarterly investor update",
+  "company_name": "NovaPay",
+  "metrics": [
+    { "label": "Revenue", "q1": 1200000, "q2": 1800000, "q3": 2400000, "q4": 3100000, "unit": "$" },
+    { "label": "Active Users", "q1": 12000, "q2": 28000, "q3": 51000, "q4": 89000, "unit": "" },
+    { "label": "Net Revenue Retention", "q1": 108, "q2": 112, "q3": 119, "q4": 124, "unit": "%" }
+  ],
+  "narrative": "NovaPay had a breakout year. Revenue grew 2.6x, user base grew 7.4x, and NRR expanded every quarter — meaning existing customers are spending more, not less. The business is compounding.",
+  "style_notes": "Professional but not boring. Metrics should animate in with impact. Use a color palette that feels financial-tech: deep navy, white, with a bright green or teal accent for growth.",
+  "duration_seconds": 5
+}

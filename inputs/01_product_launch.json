@@ -1,0 +1,13 @@
+{
+  "brief": "Product launch announcement video",
+  "product_name": "Beam",
+  "tagline": "AI-powered meeting notes that actually capture what matters",
+  "description": "Beam joins your video calls, listens in real-time, and produces structured notes with action items, decisions, and follow-ups — so your team can stop taking notes and start paying attention.",
+  "key_features": [
+    "Real-time transcription with speaker identification",
+    "Automatic action item extraction",
+    "Integrates with Slack, Linear, and Notion"
+  ],
+  "style_notes": "Modern, clean, tech-forward. Think dark backgrounds with bright accent colors. The audience is startup founders and engineering leads.",
+  "duration_seconds": 5
+}

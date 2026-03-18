@@ -1,0 +1,18 @@
+# Grading
+grading/
+
+# Dependencies
+node_modules/
+
+# Output
+out/
+
+# Environment
+.env
+__pycache__/
+*.pyc
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store

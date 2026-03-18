@@ -1,0 +1,13 @@
+{
+  "brief": "Customer case study video for the sales team",
+  "company_name": "Meridian Health",
+  "quote": "We reduced claim processing time by 73% in the first quarter. The platform paid for itself in six weeks.",
+  "speaker": "Dr. Sarah Chen, VP of Operations",
+  "metrics": [
+    { "label": "Processing Time Reduction", "value": "73%" },
+    { "label": "ROI Timeline", "value": "6 weeks" },
+    { "label": "Annual Savings", "value": "$2.4M" }
+  ],
+  "style_notes": "Warm and trustworthy — this is healthcare, not fintech. Clean whites, soft blues, gentle transitions. The quote is the centerpiece. Metrics should support the story, not overwhelm it.",
+  "duration_seconds": 5
+}
