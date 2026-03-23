@@ -1,0 +1,24 @@
+{
+  "name": "agent-thinking-videos",
+  "version": "1.0.0",
+  "description": "Build an AI agent that generates short animated videos from creative briefs using [Remotion](https://www.remotion.dev/).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WizardOfAus/Agent-Thinking-Videos.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/WizardOfAus/Agent-Thinking-Videos/issues"
+  },
+  "homepage": "https://github.com/WizardOfAus/Agent-Thinking-Videos#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0"
+  }
+}

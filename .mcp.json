@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "remotion": {
+      "command": "npx",
+      "args": ["-y", "@remotion/mcp"],
+      "cwd": "/Users/gowthamkonduri/Documents/VideoAIAgent/Agent-Thinking-Videos/my-video"
+    }
+  }
+}
