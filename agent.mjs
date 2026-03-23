@@ -35,7 +35,7 @@ you decide exactly what content to display on screen in a short animated video a
 Return ONLY a raw JSON object (no markdown, no code fences) with these fields:
 
 {
-  "title": string,            // required — hero text, concise (the product/company name or headline)
+  "title": string,            // required — title, concise (the product/company name or headline)
   "subtitle": string,         // optional — one punchy line below the title
   "quote": string,            // optional — testimonial/pull quote (verbatim from brief if present)
   "speaker": string,          // optional — quote attribution
@@ -162,7 +162,7 @@ async function main() {
     }
   }
 
-  console.log("\n── Summary ────────────────────────────────");
+  console.log("\n--- Summary ---");
   for (const r of results) {
     const status = r.success ? "✓" : "✗";
     console.log(`${status} ${r.name} (${r.attempts} attempt${r.attempts > 1 ? "s" : ""})`);

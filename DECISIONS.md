@@ -4,7 +4,7 @@
 
 When `agent.mjs` runs, it loops over every JSON in `inputs/`, sends each brief to the Claude API (`claude-opus-4-6`), and receives back a `VideoConfig` — a structured JSON object with fields like `title`, `subtitle`, `metrics`, `theme`, and `accentColor`. Claude decides which fields to populate based on the brief's `description` and `style_notes`.
 
-That `VideoConfig` is passed to Remotion via `--props`, which renders `Composition.tsx` — a single generic template built around 7 visual slots (hero title, subtitle, quote block, feature list, metric cards, CTA badge, footer). Each slot only appears if Claude populated the corresponding field. The 7 slots were designed by analysing the 4 brief types; if a new brief type introduces a new content pattern, one new slot can be added to the template without touching anything else.
+That `VideoConfig` is passed to Remotion via `--props`, which renders `Composition.tsx` — a single generic template built around 7 visual slots (title, subtitle, quote block, feature list, metric cards, CTA badge, footer). Each slot only appears if Claude populated the corresponding field. The 7 slots were designed by analysing the 4 brief types; if a new brief type introduces a new content pattern, one new slot can be added to the template without touching anything else.
 
 <!-- Describe your agent's pipeline. -->
 
