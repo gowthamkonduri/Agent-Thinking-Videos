@@ -4,8 +4,6 @@ grading/
 # Dependencies
 node_modules/
 
-# Output
-out/
 
 # Environment
 .env
